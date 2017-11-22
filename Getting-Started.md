@@ -30,3 +30,7 @@ After selecting a system you'll have access to all of the components inside. The
 Equipment contain points, which can be view by double-clicking a piece of equipment or by selecting an item and then clicking on the arrow to the right just above the equipment list. Points can also be added by dragging in a Point template or by clicking on the add button on the bottom right of the points list. Click the arrow on the left above the equipment list to go back to viewing systems.
 
 ![Points Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Point%20Section.gif)
+
+A point has devices and IO, which can be viewed in the same way Points are shown in Equipment. Double-click on a point or select the arrow on the left above the point list to view the devices and IO. Devices can only be added by dragging in a device from templates. This is because devices exist in a catalog which keeps the information about that device consistent wherever you use it. IO do not have their own templates, as they only contain information that you would likely edit anyway.
+
+![Devices/IO Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/DevicesIO%20Section.gif)
