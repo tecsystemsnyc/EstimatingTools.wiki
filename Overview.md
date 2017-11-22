@@ -35,4 +35,12 @@ Hopefully you can see how this process could be applied to a chilled water syste
 
 Let's look at how a hot water system might be represented in an excel spreadsheet:
 
+![Excel System](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Capture.png)
 
+
+This hot water system spreadsheet easily translates to a System object. 
+- In this case, the "Panel Name" column categorizes our hot water system with "lcp-hw". Every line whose "Panel Name" is "lcp-hw" belongs in our system. 
+- The equipment in that system are defined by the "system" column. So every line whose "system" is "b-1" belongs in the same Equipment object, every line whose "system" is "hwp-1" belongs in the same Equipment object, etc.
+- Every line of the spreadsheet is its own Point object, contained in it's respective Equipment and System as described above
+- In each line, the "Control Device" column would be a Device object
+- In each line, the "AI", "BI", "BO", and "Serial Points" columns would each be an IO objects
