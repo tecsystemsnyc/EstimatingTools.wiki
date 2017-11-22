@@ -63,3 +63,8 @@ The final system component option is "Proposal", which allows you to verbalize t
 
 ![Proposal Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Proposal%20Section.gif)
 
+### Bid Scope
+
+There will be times when certain scope does not fit into a system. Perhaps there is a controller that serves several systems. Maybe there are some miscellaneous costs that just need to be added to the bid as a whole. The riser certainly should exist for all the systems in a bid. All these pieces of scope are added in the "Controllers and Panels", "Network", and "Misc." tabs at the very top of the center pane of the Scope Editor. Here you can add controllers and panels, miscellaneous costs, and make network connections just as you would in a system. 
+
+![Bid Scope](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Bid%20Scope.gif)
