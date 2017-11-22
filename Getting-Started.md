@@ -90,3 +90,15 @@ The "Labor" tab displays all the labor rates and factors that go into an estimat
 "Material" displays an overview of the different material costs. Use the drop-down menu just under the selected tab to choose between viewing a summary of the Devices, Controllers, Panels, Wire, Conduit, and Misc costs in the estimate. The pane on the left will display the subtotals for the selected categoru as well as the subtotals of the various cost types for the entire estimate for comparison.
 
 ![Material Summary](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Material%20Summary.gif)
+
+### Summary
+
+This is where the final summary resides. Here you can edit the Bid Name, Bid Number, Salesperson, and Estimator associated with your bid. You can also select parameters such as tax exemption, bonded, tax rate, bond rate, shipping rate, warranty rate, etc. The total cost, markup, and price can be found at the bottom. The Price can be manually set, after which time the profit and margin will adjust accordingly based on the costs from the scope of work. On the right hand side you'll see a pie chart of all the costs in an estimate broken up by Material, Labor, Subcontractor Material, and Subcontractor Label. Use this to get a quick sense of if the costs make sense in the estimate as a whole.
+
+![Overall Summary](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Overall%20Summary.gif)
+
+## Proposal
+
+The last tab is the Proposal tab, found at the right of the topmost tabs. Here you can add proposal branches just like you do with systems, but these are associated with the bid as a whole. The drop-down menu at the far right allows you to select an overview of the systems proposal branches, as well as add notes and exclusions to the bid. All of these components will be added to an exported proposal.
+
+
