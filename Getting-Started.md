@@ -13,6 +13,12 @@ The Splash Screen greets you when you open Estimate Builder. This is where you'l
 
 All of the scope input and manipulation happens in the Scope Editor. Here you have access to templates on the left side, object being edited in the middle, and properties of the selected object on the right.
 
+### Templates
 Let's take a look at our templates. There are a number of tiles on the left hand side of the screen, each of which is a template. Just above the collection of tiles is a drop-down menu. This menu allows you to select which templates are available in the tiled collection below. Just above the drop-down menu is a search bar. Searching can be done by Name, Description, and Tags associated with a template. A search will be carried out on all objects from the category selected in the drop-down. To clear the search criteria and view all the objects again, select done.
 
 ![Templates Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Templates%20Section.gif)
+
+### Systems
+Dragging in a system from templates into the list of systems adds it to your bid. You can also start a system from scratch by clicking the add button in the bottom right corner of the systems list. In both cases you'll be given the opportunity to edit the name and other properties before submitting the addition. 
+
+![Systems Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Systems%20Section.gif)
