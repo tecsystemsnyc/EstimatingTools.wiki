@@ -4,3 +4,15 @@ Estimate Builder is a tool for creating controls estimates. You create scope obj
 
 ## Splash Screen
 ![Spash Screen](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Splash%20Screen.gif)
+
+The Splash Screen greets you when you open Estimate Builder. This is where you'll select the file containing our scope templates and optionally an existing bid file. Selecting "Create New" will start you off with a new bid with access to all the templates in the selected templates file.
+
+## Editor
+![Editor](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Editor.png)
+
+
+All of the scope input and manipulation happens in the Scope Editor. Here you have access to templates on the left side, object being edited in the middle, and properties of the selected object on the right.
+
+Let's take a look at our templates. There are a number of tiles on the left hand side of the screen, each of which is a template. Just above the collection of tiles is a drop-down menu. This menu allows you to select which templates are available in the tiled collection below. Just above the drop-down menu is a search bar. Searching can be done by Name, Description, and Tags associated with a template. A search will be carried out on all objects from the category selected in the drop-down. To clear the search criteria and view all the objects again, select done.
+
+![Templates Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Templates%20Section.gif)
