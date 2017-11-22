@@ -34,3 +34,11 @@ Equipment contain points, which can be view by double-clicking a piece of equipm
 A point has devices and IO, which can be viewed in the same way Points are shown in Equipment. Double-click on a point or select the arrow on the left above the point list to view the devices and IO. Devices can only be added by dragging in a device from templates. This is because devices exist in a catalog which keeps the information about that device consistent wherever you use it. IO do not have their own templates, as they only contain information that you would likely edit anyway.
 
 ![Devices/IO Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/DevicesIO%20Section.gif)
+
+Systems have other children besides equipment, all of which are accessible from the drop-down menu above the equipment list after selecting a system. Selecting "Controllers" will show all of the controllers and panels in a system. They can be added the same way as other scope items. Go back to the system list by selecting the back arrow in the upper left corner.
+
+![Controllers/Panels Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/ContrllersPanels%20Section.gif)
+
+Controllers can associated with a panel by selecting the panel from the "Containing Panel" drop-down menu on each controller item. This represents a controller being physically in a panel.
+
+ ![Controller In Panel Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/ControllerInPanel%20Section.gif)
