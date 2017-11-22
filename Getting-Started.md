@@ -46,3 +46,11 @@ Controllers can associated with a panel by selecting the panel from the "Contain
 Miscellaneous costs can be added by selecting "Misc" from the system component drop-down menu. Here you can add lump costs as either TEC Systems costs r electrical subcontractor costs. Misc costs can be added by dragging in a "Misc. Costs" or "Misc. Wiring" template or by using the interface at the bottom of the miscellaneous costs lists.
 
  ![Misc Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Misc%20Section.gif)
+
+Connections between controllers and field devices are made in the "Electrical" component section. On the left side of the "Electrical" section you'll find a list of controllers and a list of points which can be connected. After selecting a controller from the "Controllers" list, drag a point from the "Unconnected Points" list into the area on the right to make a connection. If the Controller does not have IO capacity for the point you are trying to add, you will not be able to make the connection. 
+
+![Make Conection Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Make%20Connection%20Section.gif)
+
+Once you've made a connection, you can edit its properties. The wire length, conduit length, and conduit type should all be entered.
+
+![Edit Conection Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Edit%20Connection.gif)
