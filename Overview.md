@@ -34,6 +34,8 @@ A System is meant to encapsulate the control scope for a physical system as desc
 
 Hopefully you can see how this process could be applied to a chilled water system, condenser water system, or any other system which would appear in a sequence of operations. 
 
+## Moving from Excel
+
 Let's look at how a hot water system might be represented in an excel spreadsheet:
 
 ![Excel System](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Capture.png)
@@ -47,3 +49,7 @@ This hot water system spreadsheet easily translates to a System object.
 - In each line, the "AI", "AO", "BI", "BO", and "Serial Points" columns would each be an IO objects
 
 An Excel workbook might also contain a separate sheet for DDC controls, panel hardware, and miscellaneous wiring for our system. All of those pieces of information now reside in the System object to which they belong, in stead of in their own silos. 
+
+## Wiring
+
+
