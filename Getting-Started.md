@@ -25,6 +25,8 @@ Dragging in a system from templates into the list of systems adds it to your bid
 
 After selecting a system you'll have access to all of the components inside. The first components are the equipment. You can add equipment to a system the same way a system was added: by dragging in an equipment template or clicking the add button in the bottom right corner of the equipment list. You can delete a piece of scope at any time by right clicking on the item and selecting "Delete".
 
-![Systems Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Equipment%20Section.gif)
+![Equipment Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Equipment%20Section.gif)
 
 Equipment contain points, which can be view by double-clicking a piece of equipment or by selecting an item and then clicking on the arrow to the right just above the equipment list. Points can also be added by dragging in a Point template or by clicking on the add button on the bottom right of the points list. Click the arrow on the left above the equipment list to go back to viewing systems.
+
+![Points Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Point%20Section.gif)
