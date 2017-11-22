@@ -54,3 +54,12 @@ Connections between controllers and field devices are made in the "Electrical" c
 Once you've made a connection, you can edit its properties. The wire length, conduit length, and conduit type should all be entered.
 
 ![Edit Conection Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Edit%20Connection.gif)
+
+Connections make utilizing a network protocol, such as BACNet, can be make under the "Network" system component section. This section has a list of controllers, a list of network devices, and an area for creating and editing connections. After selecting a controller, you can create a network connection by selecting the wire type and protocol. Now that a connection is made, you may select it to see the objects associated with that connection to the right of the selected connection. Dragging a controller or network device into this area will connect it to the selected connection. Note that only network devices and controllers that are compatible with _both_ the network protocol and the termination type can be connected.
+
+**NEED NETWORK CONNECTION GIF PENDING FINALIZATION OF NETWORK VIEW IN SYSTEMS**
+
+The final system component option is "Proposal", which allows you to verbalize the scope within a system. This is a handy way to make note of what you're doing and formalize the scope of work you're creating. The proposal section contains a list of "Branches" that are just text. These branches can have sub-branches, just like a hierarchal list in a word processor. Add a new branch by clicking the button on the top right above the Branches list on any level of the branches. These branches become particularly useful when it come time to create a proposal based on your estimate. All the information gathered here will be format into a word document to kick start the proposal writing process.
+
+![Proposal Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Proposal%20Section.gif)
+
