@@ -68,3 +68,19 @@ The final system component option is "Proposal", which allows you to verbalize t
 There will be times when certain scope does not fit into a system. Perhaps there is a controller that serves several systems. Maybe there are some miscellaneous costs that just need to be added to the bid as a whole. The riser certainly should exist for all the systems in a bid. All these pieces of scope are added in the "Controllers and Panels", "Network", and "Misc." tabs at the very top of the center pane of the Scope Editor. Here you can add controllers and panels, miscellaneous costs, and make network connections just as you would in a system. 
 
 ![Bid Scope](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Bid%20Scope.gif)
+
+## Review
+
+After adding some scope to a bid, the Review tab is where you can get an overview of the various costs that make up the estimate. 
+
+### Itemized 
+
+Selecting the "Itemized" tab just under the selected "Review" tab will show you the total price of the estimate broken out by system. This effectively gives you a unit price-style list of scope items. The Miscellaneous costs and controllers and panels associated with the bid as a whole are also included so that all cost items are shown.
+
+![System Itemized](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/System%20Itemized.gif)
+
+### Labor
+
+The "Labor" tab displays all the labor rates and factors that go into an estimate. The individual costs of each department of TEC labor and subcontractor labor can all be seen separately. If necessary, lump sums of hours may be added per department as well. TEC labor is determined from a regression based on points, the confidence level of which can be selected from the "Confidence Level" drop-down menu in the middle of the window. The confidence level defaults to 95%, which means that there is a 95% chance that the calculated labor will be at least the required labor given the number of points input. Various other parameters such as individual labor rates, overtime, union vs. non-union, etc. can all be edited in this view.
+
+![Labor](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Labor.gif)
