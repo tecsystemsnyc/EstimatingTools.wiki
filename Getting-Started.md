@@ -42,3 +42,7 @@ Systems have other children besides equipment, all of which are accessible from 
 Controllers can associated with a panel by selecting the panel from the "Containing Panel" drop-down menu on each controller item. This represents a controller being physically in a panel.
 
  ![Controller In Panel Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/ControllerInPanel%20Section.gif)
+
+Miscellaneous costs can be added by selecting "Misc" from the system component drop-down menu. Here you can add lump costs as either TEC Systems costs r electrical subcontractor costs. Misc costs can be added by dragging in a "Misc. Costs" or "Misc. Wiring" template or by using the interface at the bottom of the miscellaneous costs lists.
+
+ ![Misc Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Misc%20Section.gif)
