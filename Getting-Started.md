@@ -37,7 +37,7 @@ A point has devices and IO, which can be viewed in the same way Points are shown
 
 Systems have other children besides equipment, all of which are accessible from the drop-down menu above the equipment list after selecting a system. Selecting "Controllers" will show all of the controllers and panels in a system. They can be added the same way as other scope items. Go back to the system list by selecting the back arrow in the upper left corner.
 
-![Controllers/Panels Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/ContrllersPanels%20Section.gif)
+![Controllers/Panels Section](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/ControllersPanels%20Section.gif)
 
 Controllers can associated with a panel by selecting the panel from the "Containing Panel" drop-down menu on each controller item. This represents a controller being physically in a panel.
 
