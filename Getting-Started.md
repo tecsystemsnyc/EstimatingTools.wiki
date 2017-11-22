@@ -8,7 +8,7 @@ Estimate Builder is a tool for creating controls estimates. You create scope obj
 The Splash Screen greets you when you open Estimate Builder. This is where you'll select the file containing our scope templates and optionally an existing bid file. Selecting "Create New" will start you off with a new bid with access to all the templates in the selected templates file.
 
 ## Editor
-![Editor](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Editor.png)
+![Editor](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Edior.png)
 
 
 All of the scope input and manipulation happens in the Scope Editor. Here you have access to templates on the left side, object being edited in the middle, and properties of the selected object on the right.
