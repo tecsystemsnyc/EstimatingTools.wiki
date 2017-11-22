@@ -52,4 +52,18 @@ An Excel workbook might also contain a separate sheet for DDC controls, panel ha
 
 ## Wiring
 
+![Excel System](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Connections.png)
+
+All wiring takes the form of a Connection object. Connections exist between a Controller and a Point, as shown in the diagram above. Connections have information about the material and distance associated with a physical electrical connection. 
+
+Let's go back to the hot water system. We need to pick up start, stop, and status for a pump through a current sensing relay. We made our start/stop/status Point object and added it to the pump Equipment Object in the hot water system. We've already added a Controller object to the hot water system. Now we need to define a Connection between the Controller and the start/stop/status point. We would:
+
+- Make a new Connection object between our Controller and Point objects
+- Add the length of the wire run (likely between the LCP and the field device)
+- Add the length of the conduit run (could be the same as the wire run, or perhaps a stub-up)
+- Assign the kind of conduit (EMT, Rigid, etc.)
+
+You'll notice that we did not define the kind of wire we would be using. This is automatically determined by the accepted terminations of the Device object, and therefore can not be manually set.
+
+The other type of Connection object that might exist is a network connection. In this case, you define the wire type, protocol, and length first before adding objects. A network connection will start from a Controller object just like before, but the connection can be made to other Controller objects, Points whose IO contains network protocols, and can also have multiple objects in one connection in a daisy chain.
 
