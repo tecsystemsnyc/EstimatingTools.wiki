@@ -101,4 +101,4 @@ This is where the final summary resides. Here you can edit the Bid Name, Bid Num
 
 The last tab is the Proposal tab, found at the right of the topmost tabs. Here you can add proposal branches just like you do with systems, but these are associated with the bid as a whole. The drop-down menu at the far right allows you to select an overview of the systems proposal branches, as well as add notes and exclusions to the bid. All of these components will be added to an exported proposal.
 
-
+![Bid Proposal](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Bid%20Proposal.gif)
