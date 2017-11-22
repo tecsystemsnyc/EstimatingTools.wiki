@@ -49,7 +49,7 @@ An Excel workbook might also contain a separate sheet for DDC controls, panel ha
 
 ## Wiring
 
-![Excel System](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Connections.png)
+![Connections](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Connections.png)
 
 All wiring takes the form of a Connection object. Connections exist between a Controller and a Point, as shown in the diagram above. Connections have information about the material and distance associated with a physical electrical connection. 
 
