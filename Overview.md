@@ -30,6 +30,7 @@ A System is meant to encapsulate the control scope for a physical system as desc
       - Add IO objects to their respective Point objects
   - Add a Controller object, which will be responsible for picking up the points, to the hot water system
   - Add a Panel object to the hot water system
+  - Add a Miscellaneous Cost object for any wiring or other lump costs associated with the system
 
 Hopefully you can see how this process could be applied to a chilled water system, condenser water system, or any other system which would appear in a sequence of operations. 
 
@@ -43,4 +44,6 @@ This hot water system spreadsheet easily translates to a System object.
 - The equipment in that system are defined by the "system" column. So every line whose "system" is "b-1" belongs in the same Equipment object, every line whose "system" is "hwp-1" belongs in the same Equipment object, etc.
 - Every line of the spreadsheet is its own Point object, contained in it's respective Equipment and System as described above
 - In each line, the "Control Device" column would be a Device object
-- In each line, the "AI", "BI", "BO", and "Serial Points" columns would each be an IO objects
+- In each line, the "AI", "AO", "BI", "BO", and "Serial Points" columns would each be an IO objects
+
+An Excel workbook might also contain a separate sheet for DDC controls, panel hardware, and miscellaneous wiring for our system. All of those pieces of information now reside in the System object to which they belong, in stead of in their own silos. 
