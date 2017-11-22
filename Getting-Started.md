@@ -84,3 +84,9 @@ Selecting the "Itemized" tab just under the selected "Review" tab will show you 
 The "Labor" tab displays all the labor rates and factors that go into an estimate. The individual costs of each department of TEC labor and subcontractor labor can all be seen separately. If necessary, lump sums of hours may be added per department as well. TEC labor is determined from a regression based on points, the confidence level of which can be selected from the "Confidence Level" drop-down menu in the middle of the window. The confidence level defaults to 95%, which means that there is a 95% chance that the calculated labor will be at least the required labor given the number of points input. Various other parameters such as individual labor rates, overtime, union vs. non-union, etc. can all be edited in this view.
 
 ![Labor](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Labor.gif)
+
+### Material
+
+"Material" displays an overview of the different material costs. Use the drop-down menu just under the selected tab to choose between viewing a summary of the Devices, Controllers, Panels, Wire, Conduit, and Misc costs in the estimate. The pane on the left will display the subtotals for the selected categoru as well as the subtotals of the various cost types for the entire estimate for comparison.
+
+![Material Summary](https://github.com/tecsystemsnyc/EstimatingTools/blob/master/Wiki%20Images/Material%20Summary.gif)
