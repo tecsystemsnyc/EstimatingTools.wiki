@@ -62,5 +62,7 @@ Let's go back to the hot water system. We need to pick up start, stop, and statu
 
 You'll notice that we did not define the kind of wire we would be using. This is automatically determined by the accepted terminations of the Device object, and therefore can not be manually set.
 
+## Network
+
 The other type of Connection object that might exist is a network connection. In this case, you define the wire type, protocol, and length first before adding objects. A network connection will start from a Controller object just like before, but the connection can be made to other Controller objects, Points whose IO contains network protocols, and can also have multiple objects in one connection in a daisy chain.
 
