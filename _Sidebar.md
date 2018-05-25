@@ -1,4 +1,4 @@
-[Home](https://github.com/tecsystemsnyc/EstimatingTools/wiki)
+#[Home](https://github.com/tecsystemsnyc/EstimatingTools/wiki)
 
 ### Program Help
 * [Getting Started](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Getting-Started)
