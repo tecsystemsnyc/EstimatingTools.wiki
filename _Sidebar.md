@@ -1,4 +1,8 @@
-## Program Help
+[Home](https://github.com/tecsystemsnyc/EstimatingTools/wiki)
+
+### Program Help
 * [Getting Started](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Getting-Started)
 
-## Software Documentation
+### Software Documentation
+* [Model Overview](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Model-Overview)
+* [Model Library Index](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Model-Library-Index)
