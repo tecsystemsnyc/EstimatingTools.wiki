@@ -2,6 +2,7 @@
 
 ### Program Help
 * [Getting Started](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Getting-Started)
+* [Exports](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Exports)
 
 ### Software Documentation
 * [Model Overview](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Model-Overview)
