@@ -7,3 +7,4 @@
 
 ### Software Documentation
 * [Model Library Index](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Model-Library-Index)
+* [Publishing](https://github.com/tecsystemsnyc/EstimatingTools/wiki/Publishing)
