@@ -39,13 +39,13 @@ Let's look at how a hot water system might be represented in an excel spreadshee
 
 
 This hot water system spreadsheet easily translates to a System object. 
-- In this case, the "Panel Name" column categorizes our hot water system with "lcp-hw". Every line whose "Panel Name" is "lcp-hw" belongs in our system. 
+- In this case, the "Panel Name" column categorizes our hot water system with "lcp-hw". Every line who's "Panel Name" is "lcp-hw" belongs in our system. 
 - The equipment in that system are defined by the "system" column. So every line whose "system" is "b-1" belongs in the same Equipment object, every line whose "system" is "hwp-1" belongs in the same Equipment object, etc.
-- Every line of the spreadsheet is its own Point object, contained in it's respective Equipment and System as described above
+- Every line of the spreadsheet is its own Point object, contained in its respective Equipment and System as described above
 - In each line, the "Control Device" column would be a Device object
 - In each line, the "AI", "AO", "BI", "BO", and "Serial Points" columns would each be an IO objects
 
-An Excel workbook might also contain a separate sheet for DDC controls, panel hardware, and miscellaneous wiring for our system. All of those pieces of information now reside in the System object to which they belong, in stead of in their own silos. 
+An Excel workbook might also contain a separate sheet for DDC controls, panel hardware, and miscellaneous wiring for our system. All of those pieces of information now reside in the System object to which they belong, instead of in their own silos. 
 
 ## Wiring
 
@@ -60,7 +60,7 @@ Let's go back to the hot water system. We need to pick up start, stop, and statu
 - Add the length of the conduit run (could be the same as the wire run, or perhaps a stub-up)
 - Assign the kind of conduit (EMT, Rigid, etc.)
 
-You'll notice that we did not define the kind of wire we would be using. This is automatically determined by the accepted terminations of the Device object, and therefore can not be manually set.
+You'll notice that we did not define the kind of wire we would be using. This is automatically determined by the accepted terminations of the Device object, and therefore cannot be manually set.
 
 ## Network
 
