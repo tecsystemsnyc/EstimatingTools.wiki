@@ -1,0 +1,2 @@
+#Valve Selection
+After setting up a system, either from scratch or especially from a template, the valves in the various points may not be exactly the right fit for that purpose. Go through each typical system sequence (Scope Editor -> Systems -> Typical System Definitions) and select "Valves" from the component drop-down. By selecting the valves already in your system on the left, you can replace them with a different valve in the catalog which fits the criteria given by the form in the middle of the screen.
