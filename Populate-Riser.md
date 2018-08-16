@@ -1,0 +1,4 @@
+# Populating the Riser (Adding Locations)
+Click on the Riser tab. Add a specific name (ex: roof) into the "Name" text box, and then add a tag (ex: R) into the "Tag" textbox. Click "Add Location" to add it to the riser and make it available as a location for your scope. This means a pump on the roof would be tagged P-R-1, etc. 
+
+Alternatively, you can add many numbered floors all at once. Add a common name (ex: Level) into the "Common Name" text box, add the beginning number (ex: 1) into the "Start" text box, and add the ending number (ex: 66) into the "End" textbox. Click the "Add Pattern" button to add locations from the start all the way to the end (ex: Level 1 ... Level 66), where the tags are the numbers of the locations.
