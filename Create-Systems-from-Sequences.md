@@ -1,0 +1,2 @@
+# Creating System Sequences
+Referring to a sequence of operations, add the appropriate System, Equipment, Point, Device, and IO objects to fulfill the sequence. Refer to Getting Started and the Model Hierarchy.
