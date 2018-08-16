@@ -1,0 +1,2 @@
+#Bid Controllers
+The "Controllers and Panels" tab in the Scope Editor allows you to create controllers that will be accessible to systems that may not have their own, such as fans or miscellaneous alarms. Use the "Add" buttons at the bottom to add the controllers and panel hardware necessary to fulfill the BMS scope.
