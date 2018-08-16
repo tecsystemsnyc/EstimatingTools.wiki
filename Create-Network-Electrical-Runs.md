@@ -1,0 +1,2 @@
+#Bid-Level Electrical
+Go to the "Connections" tab in scope editor to create connections to all the objects in the bid. This is where network connections between systems and bid controllers should be created. Connections are made the same way they are for individual systems.
