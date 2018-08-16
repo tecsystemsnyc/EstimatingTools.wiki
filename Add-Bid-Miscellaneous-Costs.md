@@ -1,0 +1,2 @@
+#Bid Miscellaneous Costs
+The "Misc." tab in the Scope Editor has the same function as the "Misc" component in Systems, except that these lump costs and labor are for the entire bid, such as wiring for a fuel oil system or some allowance for labor.
