@@ -1,0 +1,2 @@
+# Quotes
+The Quotes tab allows you to input quoted prices for any device in the bid. The middle column will fill with devices that are identified in the catalogs as those that should get a quote, such as a particularly specialized device. Drag any item from the templates or the middle "Quotes Needed" section to the right hand side to add a quoted price that will carry over into the estimate.
