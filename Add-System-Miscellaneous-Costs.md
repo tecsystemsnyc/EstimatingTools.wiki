@@ -1,0 +1,2 @@
+# Miscellaneous Costs in System
+By selecting a system and then selecting the "Misc" option in the Components drop-down, you can add lump sum costs and labor that fall under TEC or the electrical subcontractor. Use the form at the bottom of the page to add new items.
