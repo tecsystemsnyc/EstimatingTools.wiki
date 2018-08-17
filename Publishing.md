@@ -4,7 +4,7 @@ Estimate Builder and Template Builder need to be published separately and requir
 3. Rebuild Solution
 3. Right Click Project (Estimate Builder or Template Builder) -> Add -> Existing Item
 4. Make sure you're viewing All Files (Bottom Right)
-5. Navigate to "Solution Platform" folder (x86 or x64) and add SQLite.Interop.dll
+5. Navigate to "Solution Platform" folder (bin -> (x86 or x64) -> Release-> x64) and add SQLite.Interop.dll
 6. Right Click SQLiteInterop.dll -> Properties
 7. Set "Copy to Output Directory" to "Copy Always"
 8. Make sure publish location is as desired (ex. \\tec-ny-fs01\F-General\Internal Software\Estimating Tools\Versions\1.7\Estimate Builder\x64\)
